@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600;700;800&family=Roboto:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+@import "../node_modules/flowbite-react/dist/plugin/tailwindcss/index.css";
+@source "../node_modules/flowbite-react/dist";
+
+:root {
+  font-family: Roboto, Arial, sans-serif;
+  color: #172238;
+  background: #f0f2f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.container {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+@media (min-width: 576px) { .container { max-width: 540px; } }
+@media (min-width: 768px) { .container { max-width: 720px; } }
+@media (min-width: 992px) { .container { max-width: 960px; } }
+@media (min-width: 1200px) { .container { max-width: 1140px; } }
+@media (min-width: 1400px) { .container { max-width: 1320px; } }
+
+
+        .social-header { height:74px; background:#fff; border-bottom:1px solid #e1e7ef; }
+        .header-inner { height:100%; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:24px; }
+        .social-brand { display:flex; align-items:center; gap:14px; color:#182338; text-decoration:none; font-size:22px; font-weight:800; white-space:nowrap; }
+        .brand-badge { width:45px; height:45px; border-radius:15px; display:grid; place-items:center; background:#0b328f; color:#fff; font-size:11px; font-weight:900; letter-spacing:-.7px; }
+        .header-nav { height:58px; display:flex; align-items:center; gap:4px; padding:4px; border:1px solid #dfe6ef; border-radius:22px; background:#f7f9fc; }
+        .header-link { position:relative; height:46px; display:flex; align-items:center; justify-content:center; gap:9px; padding:0 18px; border-radius:16px; color:#475970; text-decoration:none; font-weight:700; white-space:nowrap; }
+        .header-link.active { background:#fff; color:#1671f8; }
+        .notice-count { position:absolute; top:2px; left:30px; min-width:20px; height:20px; padding:0 5px; border-radius:99px; display:grid; place-items:center; background:#f0444c; color:#fff; font-size:11px; line-height:1; }
+        .social-content { margin:18px auto 0; display:grid; grid-template-columns:300px minmax(0,1fr) 375px; gap:20px; align-items:start; }
+        .side-nav { padding:15px; border:1px solid #dce4ee; border-radius:21px; background:#fff; box-shadow:0 1px 3px #2336531a; }
+        .side-link { height:46px; display:flex; align-items:center; gap:15px; padding:0 15px; border-radius:15px; color:#34445c; text-decoration:none; font-weight:700; }
+        .side-link + .side-link { margin-top:4px; }
+        .side-link.active { background:#e6f2ff; color:#1671f8; }
+        .route-outlet { min-width:0; }
+        .route-label { min-height:160px; display:grid; place-items:center; border:1px solid #dce4ee; border-radius:21px; background:#fff; color:#71819a; box-shadow:0 1px 3px #2336531a; font-size:18px; }
+        .right-rail-space { min-height:1px; }
+        @media(max-width:1050px) { .social-content { grid-template-columns:230px minmax(0,1fr); } .right-rail-space { display:none; } .header-inner { grid-template-columns:minmax(0,1fr) auto auto; gap:10px; } .header-nav { grid-column:auto; grid-row:auto; } }
+        @media(max-width:680px) { .social-header { height:auto; } .header-inner { min-height:66px; grid-template-columns:minmax(0,1fr) auto auto; gap:6px; } .social-brand { gap:8px; font-size:17px; } .brand-badge { width:38px; height:38px; border-radius:13px; } .header-nav { height:48px; gap:0; padding:3px; border-radius:17px; } .header-link { width:43px; height:40px; padding:0; gap:0; } .header-link span:not(.notice-count) { display:none; } .notice-count { top:0; left:25px; min-width:17px; height:17px; font-size:10px; } .social-content { margin-top:12px; grid-template-columns:1fr; gap:12px; } .side-nav { display:flex; gap:5px; overflow-x:auto; padding:7px; border-radius:16px; } .side-link { height:40px; flex:0 0 auto; gap:7px; padding:0 11px; font-size:13px; } .side-link + .side-link { margin-top:0; } .route-label { min-height:130px; } }
